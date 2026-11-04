@@ -5,15 +5,19 @@
 > **repo นี้เป็น Public** ใครก็เปิดดูได้ — ใส่ได้เฉพาะไอคอนและโลโก้ **ห้ามใส่** รูปคน สลิป เอกสาร หรือไฟล์ที่มีข้อมูลส่วนตัว
 
 ## ใช้ยังไง
-ลิงก์รูปผ่าน jsDelivr (โหลดเร็ว จำไว้ในเครื่อง) ล็อกรุ่นด้วยป้าย (tag) เสมอ:
+ลิงก์รูปผ่าน jsDelivr (โหลดเร็ว จำไว้ในเครื่อง) ล็อกรุ่นด้วยรหัส commit เสมอ:
 
 ```
-https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@v1/tabler/<สี>/<ชื่อไอคอน>.png
+https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@<รหัส commit>/tabler/<สี>/<ชื่อไอคอน>.png
 ```
 
-ตัวอย่าง: `https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@v1/tabler/007AFF/trophy.png`
+ตัวอย่าง (ชุดแรก 5 พ.ย. 2569): `https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@d2ecb5bab3/tabler/007AFF/trophy.png`
 
-ล็อกรุ่นเพราะ jsDelivr จำไฟล์ของ `@main` ไว้นานหลายชั่วโมง · เพิ่มหรือแก้ไอคอนแล้ว ให้ติดป้ายรุ่นใหม่ (v2, v3 …) แล้วเปลี่ยนเลขรุ่นในโค้ดของโปรเจกต์ที่ใช้
+ล็อกด้วยรหัส commit เพราะ jsDelivr จำไฟล์ของ `@main` ไว้นานหลายชั่วโมง ส่วนรหัส commit ไม่มีวันเปลี่ยน · เพิ่มหรือแก้ไอคอนแล้ว ให้เอารหัส commit ใหม่ไปใส่ในโค้ดของโปรเจกต์ที่ใช้
+
+| โปรเจกต์ | ใช้รหัส commit |
+|---|---|
+| powernc-competition | `d2ecb5bab3` |
 
 ## ไอคอนที่มี (Tabler Icons 3.35.0 · สัญญาอนุญาต MIT · เส้นหนา 1.75 · 96×96 พิกเซล)
 | ชื่อ | ใช้กับ | ตัวอย่าง |
@@ -40,7 +44,7 @@ https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@v1/tabler/<สี>/<ชื
 1. หาชื่อไอคอนที่ https://tabler.io/icons (ใช้แบบ outline)
 2. เพิ่มชื่อใน `icons.json` (หรือเพิ่มสีใน `colors`)
 3. รัน `node tools/build-icons.js` (ต้องมี node, npm, rsvg-convert) → ได้ไฟล์ใน `tabler/<สี>/`
-4. ส่งเข้า main แล้วติดป้ายรุ่นใหม่
+4. ส่งเข้า main แล้วเอารหัส commit ใหม่ไปใส่ในโค้ดของโปรเจกต์ที่ใช้
 
 ## ของเฉพาะโปรเจกต์
 - `powernc/` · `pp45/` · `jv/` — โลโก้หรือรูปของแต่ละโปรเจกต์ (ยังว่าง)
