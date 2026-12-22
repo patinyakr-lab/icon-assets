@@ -31,6 +31,21 @@ https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@<รหัส commit>/tabl
 | `trophy` | สมัครแข่ง | ![](tabler/007AFF/trophy.png) |
 | `calendar-event` | รายการที่เปิดรับ | ![](tabler/007AFF/calendar-event.png) |
 | `shirt-sport` | ทีมของฉัน | ![](tabler/007AFF/shirt-sport.png) |
+| `calendar-x` | ลา สาย ออกก่อน | ![](tabler/007AFF/calendar-x.png) |
+| `chart-pie` | วันลาที่เหลือ | ![](tabler/007AFF/chart-pie.png) |
+| `cash` | เงินเดือน | ![](tabler/007AFF/cash.png) |
+| `checklist` | งานของฉัน | ![](tabler/007AFF/checklist.png) |
+| `clipboard-list` | งานทีม | ![](tabler/007AFF/clipboard-list.png) |
+| `run` | มาฝึก | ![](tabler/007AFF/run.png) |
+| `users-group` | คลาสกลุ่ม | ![](tabler/007AFF/users-group.png) |
+| `chart-bar` | สรุปวันนี้ | ![](tabler/007AFF/chart-bar.png) |
+| `book-2` | การ์ดงาน | ![](tabler/007AFF/book-2.png) |
+| `help-circle` | คู่มือ | ![](tabler/007AFF/help-circle.png) |
+| `player-play` | ลองทำ | ![](tabler/007AFF/player-play.png) |
+| `arrow-back-up` | กลับเป็นเจ้าของ | ![](tabler/007AFF/arrow-back-up.png) |
+| `clock` | ลงเวลา | ![](tabler/007AFF/clock.png) |
+| `logout` | ออกงาน | ![](tabler/007AFF/logout.png) |
+| `flag` | ต้องตาม | ![](tabler/007AFF/flag.png) |
 
 ## สี (ทุกไอคอนมีครบทุกสี)
 | สี | ใช้กับ |
@@ -47,4 +62,5 @@ https://cdn.jsdelivr.net/gh/patinyakr-lab/icon-assets@<รหัส commit>/tabl
 4. ส่งเข้า main แล้วเอารหัส commit ใหม่ไปใส่ในโค้ดของโปรเจกต์ที่ใช้
 
 ## ของเฉพาะโปรเจกต์
-- `powernc/` · `pp45/` · `jv/` — โลโก้หรือรูปของแต่ละโปรเจกต์ (ยังว่าง)
+- `powernc/` · `pp45/` · `jv/` — โลโก้หรือรูปของแต่ละโปรเจกต์ (powernc และ jv ยังว่าง)
+- `pp45/bar-staff.png` · `bar-boss.png` · `bar-owner.png` — รูปแถบล่างของ LINE OA powerpump45 (2500×1080) ทำจาก `tools/build-pp45-bar.js`
